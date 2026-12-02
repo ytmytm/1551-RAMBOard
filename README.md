@@ -262,10 +262,8 @@ The whole track is captured within **one disk revolution** (about **200 ms at 30
 
 Unlike 1541-class drives, the 1551 ROM already decodes GCR **on the fly** during reads (made possible by the 2 MHz CPU). The patch reuses the same approach.
 
-## Related
+## Related projects
 
-- design for 1541: [**1541-RAMBOard**](https://github.com/ytmytm/1541-RAMBOardII)
-- design for 1571: [**1571 Track Cache ROM**](https://github.com/ytmytm/1571-TrackCacheROM)
-
-
-
+- [1541-RAMBOard](https://github.com/ytmytm/1541-RAMBOardII)
+- [1571 Track Cache ROM](https://github.com/ytmytm/1571-TrackCacheROM)
+- [1581-RAMBOard (First Bank)](https://github.com/ytmytm/1581-RAMBOard)
